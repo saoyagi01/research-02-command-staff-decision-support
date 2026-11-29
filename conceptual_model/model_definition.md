@@ -2,7 +2,7 @@
 
 ## Status and purpose
 
-This is a proposed coding protocol, not a validated method or a completed theory. The manuscript states the research question and evaluation protocol; the versioned Japanese [coding guide v0.3](coding_guide_v0.3.md) supplies operational rules. If they conflict, record the discrepancy and revise the guide rather than silently privileging either text. The basic coding record is episode × actor × right or activity × time. Labels are non-exclusive: one record may carry multiple function codes.
+This is a proposed coding protocol, not a validated method or a completed theory. The manuscript states the research question and evaluation protocol; the versioned Japanese [coding guide v0.4](coding_guide_v0.4.md) supplies operational rules. If they conflict, record the discrepancy and revise the guide rather than silently privileging either text. The basic coding record is episode × actor × right or activity × time. Labels are non-exclusive: one record may carry multiple function codes.
 
 ## Unit and episode boundaries
 
@@ -35,12 +35,12 @@ Record one or more mechanisms: agenda/problem framing; information access/provis
 | Evidence category | Evidence | Coding treatment |
 |---|---|---|
 | Involvement evidence | Participation or input is documented, but no link to the decision process is traceable | Record involvement only; influence is not established |
-| Process-tracing evidence | A subsequent change in agenda, information set, options, criteria, or rationale is traceable after the actor's activity | Record a process association, not a causal effect |
+| Process-association evidence | A subsequent change in agenda, information set, options, criteria, or rationale is traceable after the actor's activity | Record a process association, not a causal effect |
 | Explicit-attribution evidence | The decision-maker or official record explicitly attributes a change or confirmation to the input | Record source, timing, and corroboration status; this is a documented attribution, not a counterfactual causal conclusion |
 
 Structural or technical gates and deterrence are mechanisms, not evidence categories. Record a formal veto separately under authority. If no supporting evidence is found in reviewed materials, do not assign an evidence category; record the source coverage and code the influence claim as unknown, without concluding that influence was absent. If a constraint cannot be linked to a particular actor's activity, record it as episode context rather than that actor's substantive influence.
 
-“Process-tracing evidence” here is a non-causal coding-category label; it does not claim process-tracing inference or establish a causal effect.
+“Process-association evidence” is a non-causal coding-category label; it does not claim process-tracing inference (the research method) or establish a causal effect. Guide changes follow the change-control rules in guide v0.4, section 9.
 
 ## Boundary rules
 

@@ -1,17 +1,18 @@
-# 意思決定エピソード分類手順の方法論的提案
+# 意思決定エピソード分類手順を評価する研究プロトコル
 
 研究2の作業リポジトリです。軍事的な指揮権限を企業へ移植するのではなく、指揮官－幕僚システムを発見的レンズとして限定利用し、意思決定エピソード内の権限・影響・支援・実行を記録する方法を検討します。
 
-> **状態：最新査読判定 Major Revision。指摘を反映中の方法論的提案の作業版**
+> **状態：最新査読判定 Major Revision。方法開発・評価研究のStudy Protocolとして再構成中の作業版**
 >
-> 現稿は検証前の評価プロトコルです。中心RQをプロトコル論文に整合させ、番号付き証拠クラスを非排他的な名義カテゴリーへ変更し、複合エピソード、境界確信度、倫理・情報管理を追記しています。日本の防衛研究機関の公表資料も任意の探索対象に加えましたが、全文と研究上の関連性を確認できた資料に限って採用し、無理に参考文献へ加えません。構造化文献レビュー、同一事例での既存手法比較、実資料コーパスによるパイロット、独立評価者による一致確認は未実施です。実資料コーパスと独立評価者がないため、実証結果は主張していません。
+> 実証結果を報告する論文ではなく、実証前のStudy Protocolとして位置づけています。九つの研究フェーズ、現時点で固定する事項と後続で固定する事項、資料コーパス選定計画、評価者要件、変更管理、登録・公開方針、Declarations（暫定）を追記し、証拠カテゴリーを「過程関連証拠」へ改称して分類ガイドをv0.4にしました。構造化文献レビュー、同一事例での既存手法比較、実資料コーパスによるパイロット、独立評価者による一致確認は未実施です。投稿先の選定、事前登録、倫理審査要否の判定、第二評価者の確保も未完了で、実証結果は主張していません。日本の防衛研究機関の公表資料は任意の探索対象で、全文と研究上の関連性を確認できた資料に限って採用します。
 
 ## 正式成果物候補
 
 - Markdown：[`manuscript/指揮幕僚機能に基づく組織的意思決定支援の概念モデル.md`](manuscript/指揮幕僚機能に基づく組織的意思決定支援の概念モデル.md)
 - PDF：未生成
 - 図版：[`figures/`](figures/)
-- 暫定分類ガイド：[`conceptual_model/coding_guide_v0.3.md`](conceptual_model/coding_guide_v0.3.md)
+- 暫定分類ガイド：[`conceptual_model/coding_guide_v0.4.md`](conceptual_model/coding_guide_v0.4.md)
+- 投稿先要件の確認表：[`submission/venue_requirements.md`](submission/venue_requirements.md)
 - 構造化文献レビュー案：[`literature_review/search_strategy.md`](literature_review/search_strategy.md)
 - 上位研究プログラム原本（ユーザー提供・無変更保存）：[`research_plan/research_program_command_staff_agile_detailed_v2.md`](research_plan/research_program_command_staff_agile_detailed_v2.md)
 - 研究計画：[`research_plan/research_plan_v2.md`](research_plan/research_plan_v2.md)
