@@ -31,6 +31,8 @@
 - 軍事組織と知識労働組織の制度的・倫理的差異を維持し、対応づけるのは機能に限ります。
 - PMOやAgile CoEを一枚岩の役割として扱わず、実際の機能・権限配置で記述します。
 - 文献情報の存在確認と、文献が本文の主張を支持するかの確認を分けます。
+- 論文の論証・文献確認・方法の透明性・限界の明示は、修士論文相当の品質を目安にします。未実施の文献レビューや実証を実施済みとして記述しません。
+- VS Codeの「file changed」確認が表示され、「Keep」を選べる場合は、状況に応じて確認を待たずに選択して構いません。変更を破棄する選択肢は、明示的な依頼がない限り選びません。
 - GitHub非公開リポジトリ：[saoyagi01/research-02-command-staff-decision-support](https://github.com/saoyagi01/research-02-command-staff-decision-support)。ローカルの`main`は`origin/main`を追跡します。
 - commitメッセージは原則日本語とし、commit後にremoteと対象ブランチを確認してpushします。
 
