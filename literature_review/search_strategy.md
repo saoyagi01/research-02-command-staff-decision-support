@@ -17,6 +17,8 @@ Search each domain separately, then use citation chaining for relevant primary a
 | Coordination and decision support | `(coordination OR "decision support" OR staff OR liaison) AND (decision OR organization) AND (activity OR function OR process)` |
 | Process tracing and episode analysis | `("process tracing" OR "decision episode" OR "episode analysis") AND (description OR evidence OR boundary OR coding)` |
 | Qualitative coding and inter-rater agreement | `("qualitative coding" OR "content analysis" OR "inter-rater reliability" OR "intercoder agreement") AND (nominal OR "multiple label" OR missing OR unknown)` |
+| Decision episodes and boundary robustness | `("decision episode" OR "decision process" OR "organizational episode" OR "event-based analysis") AND (boundary OR temporal bracketing OR "unit of analysis" OR sensitivity OR robustness)` |
+| Formal and informal influence | `("formal authority" OR "decision rights" OR "de facto authority" OR "informal authority" OR "informal influence") AND (agenda setting OR "information control" OR gatekeeping OR "expert power" OR "knowledge and authority")` |
 | Research ethics and organizational data | `("organizational research" OR "workplace research") AND (confidentiality OR anonymization OR consent OR "data management" OR reflexivity)` |
 | PMO and governance | `("project management office" OR PMO) AND (function OR governance OR authority OR support)` |
 | Agile CoE and distributed organization | `("agile center of excellence" OR "Agile CoE" OR "large-scale agile") AND (governance OR autonomy OR coordination OR decision)` |

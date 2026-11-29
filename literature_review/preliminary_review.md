@@ -25,6 +25,7 @@
 | L10 | Python Software Foundation. (2026). PEP 1 and PEP 13. https://peps.python.org/pep-0001/ ; https://peps.python.org/pep-0013/ | ページ本文（PEPの目的、ワークフロー、権限、改訂、評議会） | PEPは、提案者、スポンサー、PEP-Delegate、編集者、議論・改訂履歴、採否権限者を文書上区別し、撤回・更新可能な公開設計提案として管理される。これにより、正式な提案権限と、意見形成・提案支援・最終的な採否権限を追跡できる公開事例候補となる | 候補コーパスの可否を検討する実在資料の候補。個々のPEPの記録充足や、影響の証拠としての利用適合は未確認 |
 | L11 | F1000Research. (n.d.). Guidelines for Article Preparation for Submission: Study Protocols. https://f1000research.com/for-authors/article-guidelines/study-protocols | Study Protocolガイドラインの本文（Criteria、Main Sections、Data、Ethics、Reporting Guidelines等） | Study Protocolは任意の研究デザインであり、provisional study designsも可とする。英語原稿、合理的根拠、詳細なプロトコル、標本、分析計画、倫理、データ公開、著者貢献等を求める。臨床試験以外は本分類研究と直接比較しない。 | 候補投稿先としての適合候補を確認。投稿先未選定 |
 | L12 | Center for Open Science. OSF Registrations & Preregistrations help. https://help.osf.io/article/330-welcome-to-registrations | 登録・事前登録の説明 | 事前登録はデータ収集・分析の開始前にタイムスタンプ付きの読み取り専用計画を公開すること。登録にはテンプレート、更新、プライバシー設定、エンバーゴ、永続URLがある | 事前登録の運用を候補として定義。登録先は未確定 |
+| L13 | Python Software Foundation. PEP 572、621、8107。https://peps.python.org/pep-0572/ ; https://peps.python.org/pep-0621/ ; https://peps.python.org/pep-8107/ | PEP本文（作成者、議論、反対案、採否記録、選挙方式・候補・結果） | 複数の公開意思決定事例は、提案、提案者、議論、競合案、採否記録、実行後の修正履歴を異なる形で残す。PEP 8107は候補者、選挙期間、投票方式、結果まで記録する | 候補コーパスの実施可能性確認に使用。個別事例がすべての適格基準を満たすかは未確認 |
 
 ## 設計判断と根拠の対応
 

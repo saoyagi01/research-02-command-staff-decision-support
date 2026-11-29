@@ -8,8 +8,8 @@
 
 | 確認項目 | 内容 | 現状 |
 |---|---|---|
-| Article Type | Study Protocol、Protocol、Methodology、Registered Report等のうち、方法開発・評価研究で、実証前の投稿を認めるもの | 未確認 |
-| 対象領域 | 組織研究、意思決定、情報システム、プロジェクト研究、研究方法論等 | 未確認 |
+| Article Type | Study Protocol、Protocol、Methodology、Registered Report等のうち、方法開発・評価研究で、実証前の投稿を認めるもの | F1000Researchは候補として「Study Protocol」または、より暫定的な段階では「provisional Study Protocol」を候補Article Typeとして確認（要件と未確定事項は同表の行参照）。最終的な投稿先・類型は未確定 |
+| 対象領域 | 組織研究、意思決定、情報システム、プロジェクト研究、研究方法論等 | F1000Researchは「任意の研究デザイン」を候補として明示。組織研究が受理分野かは個別審査で未確定 |
 | 実証前投稿 | データ収集前・分類前の投稿を認めるか | 未確認 |
 | 倫理承認 | 提出時に必須か、条件付きか。公開資料のみの場合の扱い | 未確認 |
 | 研究登録 | 登録番号の要否、指定登録先 | 未確認 |
