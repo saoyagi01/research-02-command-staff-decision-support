@@ -27,6 +27,7 @@
 | 2026-11-30 | PLOS ONE Submission Guidelines (`https://journals.plos.org/plosone/s/submission-guidelines`) | 原稿はDOC/DOCX/RTF（LaTeXはPDF）。英語で提出。行番号・ページ番号が必要。脚注は不可。Vancouver形式を採用。 | PLOS ONEが本稿の類型を受理するかは未確認。形式要件の例としてのみ使用 |
 | 2026-11-30 | Center for Open Science, Registered Reports (`https://www.cos.io/initiatives/registered-reports`) | Registered Reportsはデータ収集前に査読する形式で、受理されたStage 1プロトコルはOSF Registryの「Registered Report Protocol Preregistration」で登録できる。Stage 1が仮受理された後に方法通りに実施する形式。 | 受理済みStage 1原稿の登録手順の確認であり、本稿が適合する雑誌の特定ではない |
 | 2026-11-30 | PLOS ONE Study Protocol ページ、SAGE Organizational Research Methods 投稿規定 | 取得できなかった（404、403）。 | 内容は未確認。推測で要件を記載しない |
+| 2026-11-30 | F1000Research Study Protocol guidelines (`https://f1000research.com/for-authors/article-guidelines/study-protocols`) | Study Protocolを含む任意の研究デザインを歓迎し、研究前プロトコル（provisional study designs）も投稿可能。英語。主な掲載項目はAuthors、Title、Abstract、Keywords、Main Body、Data and Software Availability、Reporting Guidelines、Ethics and Consent、Author Contributions、Competing Interests、Funding、Acknowledgments、Supplementary Material、References、Figures and Tables等。臨床試験でなければSPIRIT登録は不要だが、Systematic Reviewは登録・PRISMA-P。研究の倫理的枠組みと承認・同意、データ公開方針を記載する必要がある。 | 候補誌としては適合候補。投稿先未選定。パイロット、内部資料、登録要件を含む個別プロトコル要件は追加確認が必要 |
 
 ## 報告指針の方針
 

@@ -22,13 +22,16 @@
 | L7 | Gräßler, I., Thiele, H., Grewe, B., & Hieb, M. (2022). Responsibility assignment in systems engineering. *Proceedings of the Design Society: International Design Conference – DESIGN 2022*, 1875–1884（10頁）. https://doi.org/10.1017/pds.2022.190 | 第1〜2節および第3節の冒頭 | RACI（Responsible, Accountable, Consulted, Informed）は、業務の関与者の役割と責任を可視化するのに一般に使われる。各タスクの説明責任者（A）は1名とすべきだと整理され、小規模チームでは同一人物がRとAを兼ねることがある。支援（S）等を加えた変種がある。役割と、その役割を担う人は別であり、一人が複数の役割を持ち得る。責任の割当は工程と成果物に基づく | 比較対象となる既存手法（RACI型）の特徴を記述する根拠。二次的な説明であり、RACIの原典（Costello 2012等）は未確認。権限と実質的影響の区別をRACIが記録できるかは、本稿の比較で確認する課題 |
 | L8 | Feltus, C., Petit, M., & Dubois, E. (2009). Strengthening employee's responsibility to enhance governance of IT: COBIT RACI chart case study. *Proceedings of the 1st ACM Workshop on Information Security Governance (WISG '09)*, 23–32. https://doi.org/10.1145/1655168.1655174 （参照したのは大学リポジトリのプレプリント版） | 要旨と第1節、第2節の冒頭 | 責任に関わる各種フレームワークは固有の責任モデルを含み、責任の概念要素について共通の合意はまだ存在しないと論じる | 責任配置の枠組み間で概念が揃っていないことを示す手がかり。プレプリントで、IT統治の文脈であり、組織全般に一般化しない |
 | L9 | Moe, N. B., Šmite, D., Paasivaara, M., & Lassenius, C. (2021). Finding the sweet spot for organizational control and team autonomy in large-scale agile software development. *Empirical Software Engineering*, 26(5), Article 101. https://doi.org/10.1007/s10664-021-09967-3 | 第1節（Introduction）の本文 | 大規模アジャイル開発では、意思決定の所在が分散し、チーム間の調整や責任の所在、意思決定構造が未解決の課題として挙げられている。自律チームの権限は、プロジェクトと文脈に応じて調整する必要がある | PMO・Agile CoE等の文脈で、権限・責任・調整を意思決定単位で記録する必要を検討する背景。ソフトウェア開発の事例研究であり、分類手順の根拠ではない |
+| L10 | Python Software Foundation. (2026). PEP 1 and PEP 13. https://peps.python.org/pep-0001/ ; https://peps.python.org/pep-0013/ | ページ本文（PEPの目的、ワークフロー、権限、改訂、評議会） | PEPは、提案者、スポンサー、PEP-Delegate、編集者、議論・改訂履歴、採否権限者を文書上区別し、撤回・更新可能な公開設計提案として管理される。これにより、正式な提案権限と、意見形成・提案支援・最終的な採否権限を追跡できる公開事例候補となる | 候補コーパスの可否を検討する実在資料の候補。個々のPEPの記録充足や、影響の証拠としての利用適合は未確認 |
+| L11 | F1000Research. (n.d.). Guidelines for Article Preparation for Submission: Study Protocols. https://f1000research.com/for-authors/article-guidelines/study-protocols | Study Protocolガイドラインの本文（Criteria、Main Sections、Data、Ethics、Reporting Guidelines等） | Study Protocolは任意の研究デザインであり、provisional study designsも可とする。英語原稿、合理的根拠、詳細なプロトコル、標本、分析計画、倫理、データ公開、著者貢献等を求める。臨床試験以外は本分類研究と直接比較しない。 | 候補投稿先としての適合候補を確認。投稿先未選定 |
+| L12 | Center for Open Science. OSF Registrations & Preregistrations help. https://help.osf.io/article/330-welcome-to-registrations | 登録・事前登録の説明 | 事前登録はデータ収集・分析の開始前にタイムスタンプ付きの読み取り専用計画を公開すること。登録にはテンプレート、更新、プライバシー設定、エンバーゴ、永続URLがある | 事前登録の運用を候補として定義。登録先は未確定 |
 
 ## 設計判断と根拠の対応
 
 | 設計判断 | 確認済みの根拠 | 根拠の状態 |
 |---|---|---|
-| D1 意思決定エピソードを分析単位とする | なし | **根拠未確認**。意思決定過程・組織エピソードの文献（Mintzberg et al., 1976; Langley, 1999等）の全文確認が必要 |
-| D2 正式権限と実質的影響を分ける | なし（Moe et al., 2021 は背景のみ） | **根拠未確認**。Aghion & Tirole (1997) の全文確認が必要 |
+| D1 意思決定エピソードを分析単位とする | PEP 1/13は提案・審議・採否という公開記録例を示す（実例候補のみ） | **一般理論の根拠は未確認**。意思決定過程・組織エピソードの文献（Mintzberg et al., 1976; Langley, 1999等）の全文確認が必要 |
+| D2 正式権限と実質的影響を分ける | PEP 1/13は提案支援と最終的な採否権限を区別する（実例候補のみ）。Moe et al. (2021)は権限と調整の文脈を示す | **一般理論の根拠は未確認**。Aghion & Tirole (1997) の全文確認が必要 |
 | D3 支援と実行を分けて記録する | L7（RACIはR・A・C・I・Sを区別する） | 部分的。既存手法が役割を区別する例を確認。支援と実行の区別が必要である理論的根拠は未確認 |
 | D4 一人の主体に複数の機能を併記する | L7（一人が複数の役割を持ち得る） | 部分的（二次的な説明） |
 | D5 影響の証拠を名義的・非排他的な記録カテゴリーとする | L1（Process Tracingとの混同回避） | カテゴリー設計そのものの根拠は**未確認**。暫定的な設計判断。命名の混同回避のみL1で支持 |
@@ -36,7 +39,7 @@
 | D7 独立分類と一致評価を行う | L2、L3 | 確認済み（計算言語学・内容分析の文脈） |
 | D8 複数選択ラベルの一致方法を事前に指定する | L2（集合ラベルでは距離の取り方でα値が変わる） | 確認済み |
 | D9 境界感度分析を行う | なし | **根拠未確認**。暫定的な設計判断 |
-| D10 事前登録と変更管理 | L4、L5、L6 | 確認済み（保健医療・心理学等の文脈。本稿の分野への適用は設計判断） |
+| D10 事前登録と変更管理 | L4、L5、L6、L12 | 確認済み（保健医療・心理学等の文脈とOSFの登録運用。本稿の分野への適用は設計判断） |
 | D11 既存手法（RACI型等）との同一事例比較 | L7、L8 | 部分的。比較対象の候補とその概念の不統一を確認。RAPID、意思決定ログ、権限表の原典は未確認 |
 
 ## 未確認の手がかり（本文の根拠として引用しない）
@@ -53,4 +56,4 @@
 
 ## 結論と次の作業
 
-予備的確認の結果、D3・D4・D6・D11は部分的に、D7・D8・D10は確認済みの根拠を得た。D1・D2・D5・D9は、**確認済みの根拠がない暫定的な設計判断**である。したがって、本稿はこれらを研究質問に対する既存研究の結論として扱わず、Phase 1と本文の2.4節で「根拠未確認」と明示する。この文書は、組織理論と分析単位に関する中核文献（Aghion & Tirole、Galbraith、Malone & Crowston、Mintzberg et al.、Langley 等）を、著者が全文へアクセスできる経路で確認するまで、完成したと扱わない。
+予備的確認の結果、D3・D4・D6・D11は部分的に、D7・D8・D10は確認済みの根拠を得た。PEP資料はD1の候補コーパスを示し、提案・審議・採否の記録を具体化する実例候補を提供するが、意思決定エピソードを一般的な分析単位として支持する理論的根拠にはならない。D2はPEPの権限・支援・採否の区別を示す実例候補を与えるが、正式権限と実質的影響を分離する一般理論は未確認である。したがってD1・D2は原則として未確認のまま、F1000Researchは候補投稿先として確認し、OSFは登録方法の候補として確認した。D5・D9は、**確認済みの根拠がない暫定的な設計判断**である。したがって、本稿はこれらを研究質問に対する既存研究の結論として扱わず、Phase 1と本文の2.4節で「根拠未確認」と明示する。この文書は、組織理論と分析単位に関する中核文献（Aghion & Tirole、Galbraith、Malone & Crowston、Mintzberg et al.、Langley 等）を、著者が全文へアクセスできる経路で確認するまで、完成したと扱わない。
