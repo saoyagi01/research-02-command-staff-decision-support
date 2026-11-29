@@ -28,8 +28,8 @@
   <text class="small" x="500" y="282">根拠・リスク・代替案</text>
 
   <rect class="box" x="688" y="210" width="240" height="115"/>
-  <text class="text" x="808" y="250">調整・実施支援</text>
-  <text class="small" x="808" y="282">依存関係・進捗・学習</text>
+  <text class="text" x="808" y="250">調整・助言</text>
+  <text class="small" x="808" y="282">依存関係・専門知識</text>
 
   <rect class="main" x="385" y="410" width="230" height="78"/>
   <text class="text" x="500" y="443">実行主体</text>
@@ -38,8 +38,8 @@
   <path class="line" d="M312 266 L372 266"/>
   <path class="line" d="M620 266 L680 266"/>
   <path class="line" d="M500 210 L500 151"/>
-  <path class="line" d="M808 325 C808 382 670 430 624 445"/>
+  <path class="line" d="M808 210 C808 160 720 110 625 100"/>
   <path class="line" d="M615 99 L955 99 L955 449 L624 449"/>
   <path class="feedback" d="M386 450 C260 450 140 390 140 335"/>
-  <text class="small" x="500" y="518">支援機能は決定権限と区別する（役割は同一主体が兼ねる場合がある）</text>
+  <text class="small" x="500" y="518">矢印は機能間の情報・権限の流れを示し、因果効果や固定的な役割分担を示さない</text>
 </svg>

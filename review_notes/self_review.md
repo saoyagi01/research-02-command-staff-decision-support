@@ -1,13 +1,14 @@
 # Self Review (working)
 
-This is an initial risk register, not a completed review.
+This is a status check of the revised draft, not a completed review or validation.
 
-| Review question | Initial assessment | Required action |
+| Review question | Current assessment | Remaining action |
 |---|---|---|
-| Is command authority kept distinct from support? | Yes in the draft definitions; not yet tested throughout the full manuscript | Audit every use of “decision”, “recommendation”, “approval”, and “authority” |
-| Is the military analogy bounded? | Boundary is stated, but sources and mapping require review | Use primary doctrine and historical scholarship; add non-transferable features |
-| Is the contribution distinguishable from existing theories? | Not established | Compare mechanisms, levels, predictions, and boundary conditions in the matrix |
-| Are PMO and Agile CoE treated as heterogeneous? | Yes as an explicit design rule | Verify against empirical literature and avoid universal claims |
-| Are propositions falsifiable? | Candidate statements remain broad | Define constructs, observable implications, rivals, and disconfirming evidence |
-| Are citations claim-verified? | No | Complete claim-level citation audit |
-| Is the PDF a verified deliverable? | No PDF yet | Generate, inspect visually, and compare content with Markdown |
+| Are formal authority, substantive influence, support, and execution distinguishable? | Separate operational rules and evidence examples are now stated; classification reliability is untested | Pilot-code decision episodes with independent raters and revise ambiguous rules |
+| Is the military comparison bounded? | FM 6-0 is presented as one Army-specific heuristic source; no institutional equivalence is claimed | Verify the Army Publishing Directorate catalog record and compare with nonmilitary theory and relevant primary sources |
+| Is there an identifiable contribution beyond existing theories? | Not established; incremental diagnostic value is now an explicit evaluation question | Compare the same cases against authority, information-processing, and coordination frameworks |
+| Are PMO and Agile CoE claims appropriately limited? | They are candidate application contexts, not empirically characterized or evaluated | Review full-text empirical literature before making claims about functions or effects |
+| Are causal propositions supported? | No causal propositions are claimed; diagnostic evaluation and disconfirmation criteria replace them | Validate the criteria and keep outcome measures separate from the framework |
+| Are citations claim-verified? | The cited FM 6-0 passages were directly checked; the APD catalog record and final consistency pass remain pending | Complete claim-level audit after literature review |
+| Are figures synchronized with the text? | SVG sources and 1000 × 560 PNG exports were visually checked; manuscript links resolve | Recheck after any later diagram edits |
+| Is the PDF a verified deliverable? | No PDF yet | Generate and inspect only after the Markdown draft stabilizes |

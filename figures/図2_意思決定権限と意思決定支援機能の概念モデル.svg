@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
-  <title id="title">図2 意思決定権限と意思決定支援機能の概念モデル</title>
-  <desc id="desc">要求、支援機能、権限を持つ意思決定者、実行、結果フィードバックの流れ</desc>
+  <title id="title">図2 意思決定エピソードの機能配置を記述する診断枠組み</title>
+  <desc id="desc">意思決定要求、支援機能、正式な決定権限、実行・フィードバックを区別して記述する模式図</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
       <path d="M0,0 L0,6 L9,3 z" fill="#355c7d"/>
@@ -25,8 +25,8 @@
   <text class="small" x="470" y="219">情報統合・専門知識の接続</text>
   <text class="small" x="470" y="249">選択肢・根拠・リスクの分析</text>
   <text class="small" x="470" y="279">依存関係・関係者の調整</text>
-  <text class="small" x="470" y="309">記録・実施支援・学習</text>
-  <text class="small" x="470" y="344">例：PMO / Agile CoE / ライン組織</text>
+  <text class="small" x="470" y="309">助言・推薦・決定記録</text>
+  <text class="small" x="470" y="344">担い手候補：PMO等・ライン組織</text>
 
   <rect class="authority" x="700" y="196" width="230" height="125"/>
   <text class="text" x="815" y="235">権限を持つ決定者</text>
@@ -42,5 +42,5 @@
   <path class="line" d="M815 321 L815 395"/>
   <path class="dash" d="M700 444 C590 480 485 430 470 380"/>
   <path class="dash" d="M815 405 C900 367 925 345 925 328"/>
-  <text class="small" x="500" y="506">権限と支援は別に記録し、正式な委任がある場合のみ重複を認める</text>
+  <text class="small" x="500" y="506">実線：要求・支援・決定・実行　破線：実行結果の還流（因果効果は示さない）</text>
 </svg>

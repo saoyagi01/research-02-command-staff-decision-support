@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
-  <title id="title">図3 軍事領域から知識労働組織への再文脈化モデル</title>
-  <desc id="desc">機能のみを抽出し、企業の制度条件に合わせて変換し、制度固有要素は移植しない</desc>
+  <title id="title">図3 軍事領域から知識労働組織への再文脈化手順</title>
+  <desc id="desc">限定された機能記述を抽出し、制度の同一視を避けて比較し、制度固有要素は移植対象から除外する</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
       <path d="M0,0 L0,6 L9,3 z" fill="#355c7d"/>
@@ -28,8 +28,8 @@
   <text class="text" x="500" y="145">機能の抽出と変換</text>
   <text class="small" x="500" y="192">抽出：情報統合・分析</text>
   <text class="small" x="500" y="222">専門知識接続・調整</text>
-  <text class="small" x="500" y="252">実施状況・学習支援</text>
-  <text class="small" x="500" y="302">変換：権限・責任を再設計</text>
+  <text class="small" x="500" y="252">意思決定前の支援機能</text>
+  <text class="small" x="500" y="302">比較：権限・責任の相違を確認</text>
   <text class="small" x="500" y="332">自発的協働・法務・契約</text>
   <text class="small" x="500" y="362">現地組織の知識・制約</text>
   <text class="small" x="500" y="412">機能類似 ≠ 制度同一</text>

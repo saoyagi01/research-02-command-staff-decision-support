@@ -1,39 +1,26 @@
 # Model Definition (working draft)
 
-## Purpose
+## Purpose and unit of analysis
 
-Represent how an organization prepares, decides, coordinates, and learns around a consequential decision without equating support with authority.
+Describe the allocation of decision rights, influence, decision-support activities, and execution around a specific decision episode. An episode is a traceable instance in which an identifiable choice or authorization is required. Do not assign a single function label to an office or person across all episodes.
 
-## Roles
+## Coding dimensions
 
-1. **Decision authority** — owns or receives formal authority to select/authorize an option and remains accountable under the applicable governance arrangement.
-2. **Decision-support functions** — help frame the decision, gather and integrate information, develop and challenge options, connect specialized knowledge, expose risks and dependencies, maintain decision records, and support follow-through.
-3. **Execution actors** — implement an authorized decision, surface feasibility constraints, and report outcomes or changed conditions.
-4. **Affected / consulted actors** — contribute local knowledge or constraints and receive relevant decision information.
+| Dimension | Operational rule | Evidence examples |
+|---|---|---|
+| Formal decision authority | A rule or delegation grants the right to select, authorize, or issue a binding veto within a stated scope. Record the scope and associated accountability. | Delegation or governance documents; approval, rejection, and decision records |
+| Substantive influence | An actor shapes the outcome without necessarily holding formal approval rights, for example through agenda-setting, information selection, criteria, or exclusion of options. Code separately from formal authority. | Agenda and option histories; access or selection records; minutes and interviews |
+| Decision support | Before or during the decision, an actor frames the question, gathers or integrates evidence, represents uncertainty, develops or compares options, connects expertise, coordinates dependencies, or advises/recommends. | Analysis, option comparison, risk and dependency records, recommendation |
+| Execution and feedback | After authorization, an actor implements the decision and reports feasibility, progress, outcomes, or changed conditions. Treat the report as input to a subsequent decision episode. | Implementation plans and outputs; progress, outcome, constraint, and change records |
 
-These are functional roles, not necessarily separate people or offices. A PMO or Agile CoE may perform some support functions, but the organization name does not establish a right to decide.
+## Coding rules
 
-## Decision-support function set (candidate)
+- Code rights, activities, and timing separately; the dimensions are not mutually exclusive actor or office types.
+- If an actor performs support activities and also holds delegated approval rights, record both with their respective evidence.
+- Treat analysis used to prepare a decision as support; treat post-implementation outcome analysis as execution feedback.
+- Classify governance, coordination, monitoring, and oversight by the specific right or activity, not by the label alone.
+- If the available record does not support a classification, code it as unknown rather than infer it from organizational titles.
 
-- Frame the decision, scope, criteria, and deadline.
-- Assemble evidence and communicate uncertainty.
-- Generate, compare, and challenge options.
-- Connect specialized or distributed knowledge.
-- Map interdependencies, stakeholders, and downstream effects.
-- Coordinate consultation and record dissent or unresolved assumptions.
-- Prepare an auditable recommendation for the authorized decision-maker.
-- Track implementation and feed results into learning.
+## Status and boundaries
 
-This is a candidate taxonomy, not a validated scale. Functions may overlap with line management, governance, project delivery, or professional communities.
-
-## Proposed mechanism
-
-Decision requirements and the distribution of relevant knowledge create demands for information integration and coordination. Support functions can reduce gaps in framing, evidence, and integration; formal authority determines who may commit the organization; execution actors determine feasibility and provide feedback. Fit is contingent on risk, interdependence, reversibility, time pressure, and accountability. More support or more centralization is not presumed to be better.
-
-## Boundaries
-
-- The model does not prescribe a universal PMO or Agile CoE structure.
-- It does not imply that staff should be neutral, omniscient, or free of incentives.
-- It does not turn military command authority into a corporate role.
-- It does not claim that a recommendation is a decision or that tracking is authorization.
-- It is conceptual and requires construct validation and empirical testing.
+This is a proposed descriptive and diagnostic framework, not a validated scale or causal model. It does not predict improvements in decision quality, speed, adaptation, accountability, or cost. A PMO or Agile CoE is a possible case context, not a proxy for any dimension. Military doctrine is used only as a bounded heuristic source for candidate functions; rank, command legitimacy, coercion, and mission-specific accountability are not transferred to other organizations.
