@@ -1,6 +1,8 @@
-# References verified for bibliographic identity
+# Initial candidate references (partial metadata checks)
 
-This list records sources whose bibliographic identity is sufficiently established for the initial draft. Inclusion here does **not** mean that every claim attributed to a source has been checked against the full text.
+This list contains initial candidates used by the draft. Some records were checked against Crossref and others were carried over from the preceding SIer manuscript. Inclusion here does **not** mean that every bibliographic field is independently verified or that every claim attributed to a source has been checked against the full text.
+
+Direct Crossref metadata was retrieved for Aghion & Tirole (1997), Hobbs & Aubry (2007), Malone & Crowston (1994), Moe et al. (2021), Lambert & Newman (2023), and van Manen & van Vliet (2014). Abstracts were returned for all except Aghion & Tirole and van Manen & van Vliet. Full-text evidence and page-level claim checks remain pending.
 
 ## Organization theory and coordination
 

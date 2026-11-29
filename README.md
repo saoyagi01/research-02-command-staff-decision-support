@@ -4,14 +4,15 @@
 
 > **状態：研究設計・初稿（未確定）**
 >
-> 添付された指示は第54～65節のみです。先行節にあったとされる研究範囲、方法、対象、先行研究の要件は未確認のため、本稿は基準版ではありません。引用の確認、査読シミュレーション、PDFの表示確認も未完了です。
+> 詳細な研究プログラム計画を受領し、研究2の範囲とRQを反映中です。文献スコーピング、一次資料確認、引用監査、査読シミュレーション、PDF生成・表示確認は未完了のため、本稿は基準版ではありません。
 
 ## 正式成果物候補
 
 - Markdown：[`manuscript/指揮幕僚機能に基づく組織的意思決定支援の概念モデル.md`](manuscript/指揮幕僚機能に基づく組織的意思決定支援の概念モデル.md)
 - PDF：未生成
 - 図版：[`figures/`](figures/)
-- 研究計画：[`research_plan/research_plan_v1.md`](research_plan/research_plan_v1.md)
+- 研究プログラム：ユーザー提供の詳細計画を反映（3本の独立論文と将来の統合理論）
+- 研究計画：[`research_plan/research_plan_v2.md`](research_plan/research_plan_v2.md)
 - 概念モデル定義：[`conceptual_model/model_definition.md`](conceptual_model/model_definition.md)
 - 文献監査：[`review_notes/citation_audit.md`](review_notes/citation_audit.md)
 

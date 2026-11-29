@@ -13,6 +13,14 @@
 
 Several streams already discuss information processing, authority, coordination, PMO diversity and agile control. Therefore the proposed gap cannot be “these topics have not been studied.” The defensible question is whether a common decision-level functional map improves discrimination between (a) decision rights, (b) staff/support work, and (c) coordination mechanisms, and whether that map yields predictions not already implied by the competing theories.
 
+## Initial evidence notes
+
+- **Hobbs & Aubry (2007):** Crossref metadata and abstract identify a three-phase research program. The abstract reports that, at the time, there was no consensus on PMO structure, functions, or value. This supports historical context and heterogeneous-function framing, but does not establish current PMO prevalence or effectiveness.
+- **Malone & Crowston (1994):** The Crossref abstract frames coordination as managing dependencies among activities. This is a direct competing explanation for some proposed support/liaison functions.
+- **Moe et al. (2021):** The Crossref abstract describes a multiple-case study in two large telecom software organizations; teams were partly self-managing, and alignment mechanisms included both top-down control and bottom-up community participation. The findings are context-bound and are not evidence about all Agile CoEs.
+- **Lambert & Newman (2023):** The Crossref abstract describes construct work as definition, operationalization, and empirical confirmation. This supports the requirement to establish discriminant validity before treating “decision-support function” as a new construct.
+- **Military source limitation:** A 2015 U.S. Army web article was retrieved, but it is a practitioner overview of Mission Command rather than primary doctrine on staff roles. Official staff-doctrine sources remain unverified.
+
 ## Coding fields for later review
 
 For each included source record: citation; type and context; unit of analysis; definition; function/authority distinction; proposed mechanism; outcome; method; evidence strength; boundary conditions; relevance; exact page/section supporting each manuscript claim.
