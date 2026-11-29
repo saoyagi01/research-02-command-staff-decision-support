@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
   <title id="title">図2 意思決定エピソードの機能配置を記述する診断枠組み</title>
-  <desc id="desc">意思決定要求、支援機能、正式な決定権限、実行・フィードバックを区別して記述する模式図</desc>
+  <desc id="desc">権利、行為、時点を別軸で記録し、同一主体に支援・影響・正式権限・実行を併記できる模式図</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
       <path d="M0,0 L0,6 L9,3 z" fill="#355c7d"/>
@@ -8,6 +8,7 @@
     <style>
       .box { fill:#f4f7fa; stroke:#355c7d; stroke-width:2; rx:12; }
       .authority { fill:#e6f0f8; stroke:#123d68; stroke-width:3; rx:12; }
+      .influence { fill:#fff4df; stroke:#a56a16; stroke-width:2.5; stroke-dasharray:7 5; rx:12; }
       .text { font-family:"Yu Gothic","Meiryo",sans-serif; fill:#18334d; font-size:21px; text-anchor:middle; }
       .small { font-family:"Yu Gothic","Meiryo",sans-serif; fill:#314b63; font-size:16px; text-anchor:middle; }
       .line { stroke:#355c7d; stroke-width:3; fill:none; marker-end:url(#arrow); }
@@ -15,6 +16,7 @@
     </style>
   </defs>
   <rect x="28" y="24" width="944" height="510" rx="18" fill="#ffffff" stroke="#c6d3df" stroke-width="2"/>
+  <text class="small" x="500" y="88">権利・行為・時点を別々に記録（同一主体に複数機能を併記可）</text>
   <rect class="box" x="55" y="196" width="205" height="125"/>
   <text class="text" x="157" y="235">意思決定の要求</text>
   <text class="small" x="157" y="266">リスク・期限・依存関係</text>
@@ -26,21 +28,28 @@
   <text class="small" x="470" y="249">選択肢・根拠・リスクの分析</text>
   <text class="small" x="470" y="279">依存関係・関係者の調整</text>
   <text class="small" x="470" y="309">助言・推薦・決定記録</text>
-  <text class="small" x="470" y="344">担い手候補：PMO等・ライン組織</text>
+  <text class="small" x="470" y="344">支援と影響は併記可能</text>
 
   <rect class="authority" x="700" y="196" width="230" height="125"/>
   <text class="text" x="815" y="235">権限を持つ決定者</text>
-  <text class="small" x="815" y="266">選択・承認・説明責任</text>
-  <text class="small" x="815" y="291">委任範囲を明示</text>
+  <text class="small" x="815" y="266">選択・承認・拘束力ある拒否</text>
+  <text class="small" x="815" y="291">説明責任は別欄に記録</text>
 
   <rect class="box" x="700" y="405" width="230" height="76"/>
   <text class="text" x="815" y="438">実行・結果観測</text>
   <text class="small" x="815" y="464">実行主体・影響を受ける者</text>
 
+  <rect class="influence" x="320" y="405" width="300" height="76"/>
+  <text class="text" x="470" y="435">実質的影響（別軸）</text>
+  <text class="small" x="470" y="457">
+    <tspan x="470">議題・情報・選択肢・基準を</tspan>
+    <tspan x="470" y="474">根拠に基づき記録</tspan>
+  </text>
+
   <path class="line" d="M260 258 L310 258"/>
   <path class="line" d="M620 258 L690 258"/>
   <path class="line" d="M815 321 L815 395"/>
-  <path class="dash" d="M700 444 C590 480 485 430 470 380"/>
+  <path class="dash" d="M700 420 C670 390 645 380 620 380 L470 380"/>
   <path class="dash" d="M815 405 C900 367 925 345 925 328"/>
-  <text class="small" x="500" y="506">実線：要求・支援・決定・実行　破線：実行結果の還流（因果効果は示さない）</text>
+  <text class="small" x="500" y="516">実線：意思決定の流れ　破線：結果情報の還流　枠：独立に記録する次元（主体の兼務可）</text>
 </svg>

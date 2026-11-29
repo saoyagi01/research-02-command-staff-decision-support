@@ -4,14 +4,14 @@
 
 > **状態：査読指摘を反映した方法論的提案の作業版**
 >
-> 査読指摘を受け、完成した概念理論ではなく方法論的提案として再構成し、エピソード境界、実質的影響の記録、境界事例、出力項目、レビュー・パイロット手順を明示しました。FM 6-0（2014年刊、2015/2016年変更）の限定された根拠段落は確認済みですが、構造化文献レビュー、競合理論との比較、引用監査、分類規則の検証、PDF生成・表示確認は未完了です。
+> 査読指摘を受け、完成した概念理論ではなく方法論的提案として再構成し、エピソード境界、実質的影響の記録、境界事例、出力項目、レビュー・パイロット手順を明示しました。証拠クラスと影響機序を分離した暫定ガイド v0.2 を作成しています。FM 6-0（2014年刊、2015/2016年変更）の限定された根拠段落は確認済みですが、構造化文献レビュー、競合理論との比較、引用監査、分類規則の検証、PDF生成・表示確認は未完了です。実資料コーパスと独立評価者がないため、実証パイロットは実施していません。
 
 ## 正式成果物候補
 
 - Markdown：[`manuscript/指揮幕僚機能に基づく組織的意思決定支援の概念モデル.md`](manuscript/指揮幕僚機能に基づく組織的意思決定支援の概念モデル.md)
 - PDF：未生成
 - 図版：[`figures/`](figures/)
-- 暫定分類ガイド：[`conceptual_model/coding_guide_v0.1.md`](conceptual_model/coding_guide_v0.1.md)
+- 暫定分類ガイド：[`conceptual_model/coding_guide_v0.2.md`](conceptual_model/coding_guide_v0.2.md)
 - 構造化文献レビュー案：[`literature_review/search_strategy.md`](literature_review/search_strategy.md)
 - 上位研究プログラム原本（ユーザー提供・無変更保存）：[`research_plan/research_program_command_staff_agile_detailed_v2.md`](research_plan/research_program_command_staff_agile_detailed_v2.md)
 - 研究計画：[`research_plan/research_plan_v2.md`](research_plan/research_plan_v2.md)

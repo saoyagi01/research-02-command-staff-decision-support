@@ -4,7 +4,7 @@
 
 This is a prospective protocol, not a completed scoping review. The exploratory lookups in `search_log.md` do not establish coverage, selection counts, or a research gap.
 
-The review will ask whether existing theories and methods already provide reproducible, episode-level descriptions of formal decision authority, substantive influence, decision support, execution/feedback, and their mismatches. It will also identify the bounded functions documented in commander-staff sources and the conditions under which the proposed coding procedure could be applied outside military settings.
+The review will ask whether existing theories and methods already provide reproducible, episode-level descriptions of formal decision authority, substantive influence, decision support, execution/feedback, and descriptive configuration states. It will also examine episode segmentation, evidence and uncertainty handling, non-exclusive coding, and the conditions under which the proposed procedure could be applied across organizational settings.
 
 ## Search domains and query blocks
 
@@ -48,7 +48,7 @@ For each included source record: citation; type and context; unit of analysis; c
 
 ## Comparative matrix and decision rule
 
-Compare organizational information processing, formal/substantive authority, knowledge and decision rights, coordination, decision-support theory, responsibility-allocation methods, PMO/CoE research, and commander-staff sources using the same fields:
+Compare organizational information processing, formal/substantive authority, knowledge and decision rights, coordination, decision-support theory, responsibility-allocation methods (including RACI/RAPID-type matrices), decision-rights matrices, decision logs, process maps, qualitative episode analysis, PMO/CoE research, and commander-staff sources using the same fields. Organization-specific studies are contexts for comparison, not presumed primary targets.
 
 | Comparison field |
 |---|
@@ -59,7 +59,10 @@ Compare organizational information processing, formal/substantive authority, kno
 | Execution and feedback |
 | Temporal relation |
 | Accountability |
-| Ability to identify mismatches |
+| Episode-boundary and segmentation rules |
+| Evidence traceability and uncertainty / missing-data handling |
+| Multiple functions or rights assigned to one actor |
+| Ability to record descriptive configurations without normative labels |
 | Evidence and boundary conditions |
 | Additional distinction, if any, provided by the proposed procedure |
 
@@ -67,4 +70,4 @@ Do not infer a gap from missing terminology. If existing frameworks or their com
 
 ## Planned pilot review and protocol safeguards
 
-Record a protocol date and version before execution. Document changes to query terms, eligibility, or extraction fields with reasons. The review is not to be called systematic or comprehensive unless coverage and selection procedures justify that description. The coding guide and literature review are separate evidence streams: the guide's illustrative boundary cases are not empirical findings.
+Record a protocol date and version before execution. Document changes to query terms, eligibility, or extraction fields with reasons. The review is not to be called systematic or comprehensive unless coverage and selection procedures justify that description. The coding guide and literature review are separate evidence streams: the guide's illustrative boundary cases are not empirical findings. A coding pilot requires an accessible corpus of real documented decision episodes and at least two independent coders; until both are available, report the pilot as planned and not performed.

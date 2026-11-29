@@ -20,6 +20,14 @@ The draft maps potential functions, not ranks, command legitimacy, military miss
 
 Neither label is treated as a stable bundle of activities or rights. Actual functions and delegated authority must be identified at the decision level.
 
+## 2026-11-30 — Keep influence mechanisms separate from evidence classes
+
+Evidence class records the kind of trace supporting an influence claim; it is not an influence magnitude, an ordinal evidence-quality score, or a mechanism. Structural or technical constraints are coded as mechanisms only when linked to an actor's activity; otherwise they remain episode context. This prevents a de facto constraint from being mistaken for a stronger evidence class or for formal authority.
+
+## 2026-11-30 — Select cases by evidence access, not organization label
+
+Candidate cases are selected by relevance to the research question and access to traceable decision, authority, and activity records. PMO and Agile CoE cases are eligible under the same criteria as other organizational settings and are not privileged as default targets.
+
 ## Pending decisions
 
 - Final integration or reduction of the five questions after the scoping review.

@@ -37,8 +37,8 @@
   <rect class="target" x="695" y="120" width="250" height="205"/>
   <text class="text" x="820" y="160">知識労働組織</text>
   <text class="small" x="820" y="205">意思決定者・支援組織</text>
-  <text class="small" x="820" y="238">PMO / Agile CoE 等</text>
-  <text class="small" x="820" y="275">権限と説明責任を明示</text>
+  <text class="small" x="820" y="238">組織名で機能を推定しない</text>
+  <text class="small" x="820" y="275">権限と説明責任を別記</text>
 
   <rect class="exclude" x="695" y="355" width="250" height="110"/>
   <text class="text" x="820" y="395">移植しない要素</text>
@@ -48,5 +48,5 @@
   <path class="line" d="M305 280 L365 280"/>
   <path class="line" d="M625 220 L685 220"/>
   <path class="line" d="M625 370 L685 405"/>
-  <text class="small" x="500" y="500">類推は限定的な機能比較であり、企業への制度移植を意味しない</text>
+  <text class="small" x="500" y="500">類推は限定的な機能比較であり、知識労働組織への制度移植を意味しない</text>
 </svg>
