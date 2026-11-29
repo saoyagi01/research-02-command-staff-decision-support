@@ -16,7 +16,7 @@ This matrix defines fields and comparator classes for the planned review; it doe
 | Qualitative episode analysis and process tracing | Unit definition, evidence linkage, rival explanations, and agreement procedures | 未確認 |
 | PMO / CoE research | Empirical context, actual functions and delegated rights, methods, and limits | 未確認 |
 | Agile / large-scale software research | Decision and coordination context, autonomy/governance, and methods | 未確認 |
-| Military command-staff sources | Bounded staff functions, decision sequence, and institution-specific elements | 未確認 |
+| Military command-staff sources (U.S. and Japan) | Bounded staff functions, decision sequence, institution-specific elements, and genre (doctrine, scholarly paper, research report, commentary) | 未確認 |
 
 ## Shared extraction dimensions
 

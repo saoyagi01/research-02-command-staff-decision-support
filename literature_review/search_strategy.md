@@ -21,19 +21,20 @@ Search each domain separately, then use citation chaining for relevant primary a
 | PMO and governance | `("project management office" OR PMO) AND (function OR governance OR authority OR support)` |
 | Agile CoE and distributed organization | `("agile center of excellence" OR "Agile CoE" OR "large-scale agile") AND (governance OR autonomy OR coordination OR decision)` |
 | Military staff functions | `("commander and staff" OR "staff organization" OR "staff work" OR "command post") AND (decision OR support OR coordination)` |
-| Japanese-language literature | Japanese equivalents for decision authority, substantive influence, organizational information processing, coordination, PMO, Agile CoE, command staff, and decision support; record each exact query |
+| Japanese defense research institutions | `("指揮幕僚" OR "幕僚活動" OR "意思決定支援" OR "意思決定要領" OR "指揮統制") AND (権限 OR 影響 OR 調整 OR 支援 OR 実行)`; search NIDS, GSDF Education and Training Research Headquarters, and National Defense Academy publications |
+| Other Japanese-language literature | Japanese equivalents for decision authority, substantive influence, organizational information processing, coordination, PMO, and Agile CoE; record each exact query |
 
 These are query blocks, not evidence that searches have been executed. Search terms may be refined after a documented pilot search; preserve original and revised versions with reasons.
 
 ## Venues and source handling
 
-Candidate discovery venues are Crossref, Google Scholar, and accessible publisher or bibliographic indexes; Japanese discovery should include CiNii Research and National Diet Library search resources where accessible. Use official U.S. Army/APD and Japanese Ministry of Defense repositories for primary doctrine and historical documents. Record unavailable venues and access restrictions. Crossref metadata and abstracts are discovery aids only, not full-text evidence. Use practitioner material to describe practice or terminology, not to support causal claims.
+Candidate discovery venues are Crossref, Google Scholar, and accessible publisher or bibliographic indexes; Japanese discovery should include CiNii Research and National Diet Library search resources where accessible. Also search relevant public materials and papers from the National Institute for Defense Studies, the Ground Self-Defense Force Education and Training Research Headquarters, and the National Defense Academy where their content bears on a review question. Use official U.S. Army/APD and Japanese Ministry of Defense repositories for primary doctrine and historical documents. Record unavailable venues and access restrictions. Crossref metadata, abstracts, and search-result snippets are discovery aids only, not full-text evidence.
 
 ## Eligibility
 
 Include a source when it provides a definition, operationalization, theory, empirical finding, boundary condition, or primary documentation relevant to at least one of the review dimensions. Include peer-reviewed research, scholarly books/chapters, and relevant official primary documents, while labeling evidence type and context.
 
-Exclude incidental mentions, duplicate records, sources without an inspectable relevant claim, and material whose only relevance is a superficial name match. Practitioner sources may be retained in a separate context set but not treated as empirical or theoretical support unless their methods warrant it.
+Exclude incidental mentions, duplicate records, sources without an inspectable relevant claim, and material whose only relevance is a superficial name match. Inclusion is based on the specific source's contribution, not the issuing institution: do not add a defense-related source to the bibliography solely because it is available or official. Classify scholarly articles, doctrine, research reports, and public commentary separately; do not treat doctrine or commentary as methodological evidence unless the source directly supports that claim. Practitioner sources may be retained in a separate context set but not treated as empirical or theoretical support unless their methods warrant it.
 
 The proposed default coverage is English and Japanese, from the earliest relevant records through the final search date. Include peer-reviewed theoretical and empirical research, scholarly books and chapters, and relevant official primary documents. Keep practitioner sources in a separate context set; do not use them as causal evidence. Exclude other languages unless a specific primary source is necessary, and record any translation or access limitations. Fix and timestamp these parameters before executing the full search; log any later deviation with its reason.
 
