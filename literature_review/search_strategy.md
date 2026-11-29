@@ -15,6 +15,9 @@ Search each domain separately, then use citation chaining for relevant primary a
 | Organizational information processing | `"organizational information processing" OR "information processing theory"` AND organization AND decision |
 | Authority, knowledge, and influence | `("decision rights" OR "formal authority" OR "substantive authority" OR "decision authority") AND (knowledge OR influence OR organization)` |
 | Coordination and decision support | `(coordination OR "decision support" OR staff OR liaison) AND (decision OR organization) AND (activity OR function OR process)` |
+| Process tracing and episode analysis | `("process tracing" OR "decision episode" OR "episode analysis") AND (description OR evidence OR boundary OR coding)` |
+| Qualitative coding and inter-rater agreement | `("qualitative coding" OR "content analysis" OR "inter-rater reliability" OR "intercoder agreement") AND (nominal OR "multiple label" OR missing OR unknown)` |
+| Research ethics and organizational data | `("organizational research" OR "workplace research") AND (confidentiality OR anonymization OR consent OR "data management" OR reflexivity)` |
 | PMO and governance | `("project management office" OR PMO) AND (function OR governance OR authority OR support)` |
 | Agile CoE and distributed organization | `("agile center of excellence" OR "Agile CoE" OR "large-scale agile") AND (governance OR autonomy OR coordination OR decision)` |
 | Military staff functions | `("commander and staff" OR "staff organization" OR "staff work" OR "command post") AND (decision OR support OR coordination)` |
@@ -63,6 +66,7 @@ Compare organizational information processing, formal/substantive authority, kno
 | Evidence traceability and uncertainty / missing-data handling |
 | Multiple functions or rights assigned to one actor |
 | Ability to record descriptive configurations without normative labels |
+| Classification effort, inter-rater reproducibility, and duplication of information |
 | Evidence and boundary conditions |
 | Additional distinction, if any, provided by the proposed procedure |
 

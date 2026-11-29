@@ -2,27 +2,28 @@
 
 研究2の作業リポジトリです。軍事的な指揮権限を企業へ移植するのではなく、指揮官－幕僚システムを発見的レンズとして限定利用し、意思決定エピソード内の権限・影響・支援・実行を記録する方法を検討します。
 
-> **状態：査読指摘を反映した方法論的提案の作業版**
+> **状態：最新査読判定 Major Revision。指摘を反映中の方法論的提案の作業版**
 >
-> 査読指摘を受け、完成した概念理論ではなく方法論的提案として再構成し、エピソード境界、実質的影響の記録、境界事例、出力項目、レビュー・パイロット手順を明示しました。証拠クラスと影響機序を分離した暫定ガイド v0.2 を作成しています。FM 6-0（2014年刊、2015/2016年変更）の限定された根拠段落は確認済みですが、構造化文献レビュー、競合理論との比較、引用監査、分類規則の検証、PDF生成・表示確認は未完了です。実資料コーパスと独立評価者がないため、実証パイロットは実施していません。
+> 現稿は検証前の評価プロトコルです。中心RQをプロトコル論文に整合させ、番号付き証拠クラスを非排他的な名義カテゴリーへ変更し、複合エピソード、境界確信度、倫理・情報管理を追記しています。構造化文献レビュー、同一事例での既存手法比較、実資料コーパスによるパイロット、独立評価者による一致確認は未実施です。実資料コーパスと独立評価者がないため、実証結果は主張していません。
 
 ## 正式成果物候補
 
 - Markdown：[`manuscript/指揮幕僚機能に基づく組織的意思決定支援の概念モデル.md`](manuscript/指揮幕僚機能に基づく組織的意思決定支援の概念モデル.md)
 - PDF：未生成
 - 図版：[`figures/`](figures/)
-- 暫定分類ガイド：[`conceptual_model/coding_guide_v0.2.md`](conceptual_model/coding_guide_v0.2.md)
+- 暫定分類ガイド：[`conceptual_model/coding_guide_v0.3.md`](conceptual_model/coding_guide_v0.3.md)
 - 構造化文献レビュー案：[`literature_review/search_strategy.md`](literature_review/search_strategy.md)
 - 上位研究プログラム原本（ユーザー提供・無変更保存）：[`research_plan/research_program_command_staff_agile_detailed_v2.md`](research_plan/research_program_command_staff_agile_detailed_v2.md)
 - 研究計画：[`research_plan/research_plan_v2.md`](research_plan/research_plan_v2.md)
 - 概念モデル定義：[`conceptual_model/model_definition.md`](conceptual_model/model_definition.md)
 - 文献監査：[`review_notes/citation_audit.md`](review_notes/citation_audit.md)
-- ゼロベース査読記録：[`review_notes/zero_based_review_2026-11-30.md`](review_notes/zero_based_review_2026-11-30.md)
+- 前回のゼロベース査読記録（旧稿対象）：[`review_notes/zero_based_review_2026-11-30.md`](review_notes/zero_based_review_2026-11-30.md)
+- 最新Major Revisionへの改訂・未完了事項：[`review_notes/revision_log.md`](review_notes/revision_log.md)／[`review_notes/self_review.md`](review_notes/self_review.md)
 
 ## 図版
 
 - [図1：指揮官－幕僚システムの機能的抽象化（PNG）](figures/図1_指揮官幕僚システムの機能的抽象化.png)（編集元：[SVG](figures/図1_指揮官幕僚システムの機能的抽象化.svg)）
-- [図2：意思決定エピソードの機能配置を記述する診断枠組み（PNG）](figures/図2_意思決定権限と意思決定支援機能の概念モデル.png)（編集元：[SVG](figures/図2_意思決定権限と意思決定支援機能の概念モデル.svg)）
+- [図2：意思決定エピソードの分類・記録項目（PNG）](figures/図2_意思決定権限と意思決定支援機能の概念モデル.png)（編集元：[SVG](figures/図2_意思決定権限と意思決定支援機能の概念モデル.svg)）
 - [図3：軍事領域から知識労働組織への再文脈化手順（PNG）](figures/図3_軍事領域から知識労働組織への再文脈化モデル.png)（編集元：[SVG](figures/図3_軍事領域から知識労働組織への再文脈化モデル.svg)）
 
 ## 作業規則

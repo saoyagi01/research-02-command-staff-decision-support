@@ -30,6 +30,8 @@ This matrix defines fields and comparator classes for the planned review; it doe
 | Execution and feedback | Are implementation, outcomes, and subsequent decisions included? |
 | Time and accountability | Are temporal order and accountability objects represented independently? |
 | Multiple functions | Can a single actor carry more than one right or activity label? |
+| Same-case comparison | What information is captured or omitted, and how do authority/influence, support/execution, and episode boundaries compare? |
+| Practical and reproducibility costs | What is the classification effort, inter-rater reproducibility, and duplication of information? |
 | Configuration description | Can separation, concentration, overlap, ambiguity, or unavailable evidence be recorded without a normative judgment? |
 | Incremental distinction | What information, if any, is added or integrated compared with the source or method? |
 
