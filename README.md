@@ -1,16 +1,18 @@
-# 意思決定権限・支援・実行の機能配置に関する概念枠組み
+# 意思決定エピソード分類手順の方法論的提案
 
-研究2の作業リポジトリです。軍事的な指揮権限を企業へ移植するのではなく、指揮官－幕僚システムに見られる機能分化を抽象化し、知識労働組織における意思決定支援機能として再文脈化することを検討します。
+研究2の作業リポジトリです。軍事的な指揮権限を企業へ移植するのではなく、指揮官－幕僚システムを発見的レンズとして限定利用し、意思決定エピソード内の権限・影響・支援・実行を記録する方法を検討します。
 
-> **状態：査読指摘を反映中の作業草稿（投稿用ではない）**
+> **状態：査読指摘を反映した方法論的提案の作業版**
 >
-> 査読指摘を受け、正式な決定権限・実質的影響・意思決定支援・実行／フィードバックを分ける観察可能な分類規則を追加し、因果命題を撤回しました。FM 6-0（2014年刊、2015/2016年変更）の限定された根拠段落は確認済みですが、体系的な文献レビュー、競合理論との比較、引用監査、分類規則の検証、PDF生成・表示確認は未完了です。
+> 査読指摘を受け、完成した概念理論ではなく方法論的提案として再構成し、エピソード境界、実質的影響の記録、境界事例、出力項目、レビュー・パイロット手順を明示しました。FM 6-0（2014年刊、2015/2016年変更）の限定された根拠段落は確認済みですが、構造化文献レビュー、競合理論との比較、引用監査、分類規則の検証、PDF生成・表示確認は未完了です。
 
 ## 正式成果物候補
 
 - Markdown：[`manuscript/指揮幕僚機能に基づく組織的意思決定支援の概念モデル.md`](manuscript/指揮幕僚機能に基づく組織的意思決定支援の概念モデル.md)
 - PDF：未生成
 - 図版：[`figures/`](figures/)
+- 暫定分類ガイド：[`conceptual_model/coding_guide_v0.1.md`](conceptual_model/coding_guide_v0.1.md)
+- 構造化文献レビュー案：[`literature_review/search_strategy.md`](literature_review/search_strategy.md)
 - 上位研究プログラム原本（ユーザー提供・無変更保存）：[`research_plan/research_program_command_staff_agile_detailed_v2.md`](research_plan/research_program_command_staff_agile_detailed_v2.md)
 - 研究計画：[`research_plan/research_plan_v2.md`](research_plan/research_plan_v2.md)
 - 概念モデル定義：[`conceptual_model/model_definition.md`](conceptual_model/model_definition.md)
@@ -29,7 +31,8 @@
 - 軍事組織と知識労働組織の制度的・倫理的差異を維持し、対応づけるのは機能に限ります。
 - PMOやAgile CoEを一枚岩の役割として扱わず、実際の機能・権限配置で記述します。
 - 文献情報の存在確認と、文献が本文の主張を支持するかの確認を分けます。
-- 本フォルダーにはGitリモートが設定されていません。基準版のcommit、push、tagは、内容の検証とリモート指定後に行います。
+- GitHub非公開リポジトリ：[saoyagi01/research-02-command-staff-decision-support](https://github.com/saoyagi01/research-02-command-staff-decision-support)。ローカルの`main`は`origin/main`を追跡します。
+- commitメッセージは原則日本語とし、commit後にremoteと対象ブランチを確認してpushします。
 
 ## PDF生成
 

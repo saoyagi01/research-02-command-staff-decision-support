@@ -1,24 +1,70 @@
-# Literature Search Strategy (draft)
+# Structured Literature Review Protocol (proposed)
 
-## Scope
+## Status and review question
 
-Identify theory and empirical studies that constrain the distinction between decision authority and decision-support functions, and sources documenting command-staff functions, PMO configurations, and Agile/large-scale software governance.
+This is a prospective protocol, not a completed scoping review. The exploratory lookups in `search_log.md` do not establish coverage, selection counts, or a research gap.
 
-## Search concepts
+The review will ask whether existing theories and methods already provide reproducible, episode-level descriptions of formal decision authority, substantive influence, decision support, execution/feedback, and their mismatches. It will also identify the bounded functions documented in commander-staff sources and the conditions under which the proposed coding procedure could be applied outside military settings.
 
-- Military: `"commander and staff"`, `"staff functions"`, command post organization, mission command, decision support.
-- Organization theory: organizational information processing, decision rights, knowledge and authority, coordination, liaison mechanisms.
-- PMO: project management office functions, PMO configuration, governance, support, control, project performance.
-- Agile: Agile CoE, center of excellence, large-scale agile, organizational control, team autonomy, agile governance.
+## Search domains and query blocks
 
-## Planned sources and search venues
+Search each domain separately, then use citation chaining for relevant primary and review sources. Adapt field tags and syntax to each venue and preserve the exact executed query.
 
-Search venue, date, exact query, result count, inclusion decision, and source URL/DOI must be recorded before claiming a review is systematic. Candidate venues include Crossref, publisher indexes, Google Scholar, official U.S. Army publications, and the Japanese Ministry of Defense.
+| Domain | Query concepts |
+|---|---|
+| Organizational information processing | `"organizational information processing" OR "information processing theory"` AND organization AND decision |
+| Authority, knowledge, and influence | `("decision rights" OR "formal authority" OR "substantive authority" OR "decision authority") AND (knowledge OR influence OR organization)` |
+| Coordination and decision support | `(coordination OR "decision support" OR staff OR liaison) AND (decision OR organization) AND (activity OR function OR process)` |
+| PMO and governance | `("project management office" OR PMO) AND (function OR governance OR authority OR support)` |
+| Agile CoE and distributed organization | `("agile center of excellence" OR "Agile CoE" OR "large-scale agile") AND (governance OR autonomy OR coordination OR decision)` |
+| Military staff functions | `("commander and staff" OR "staff organization" OR "staff work" OR "command post") AND (decision OR support OR coordination)` |
+| Japanese-language literature | Japanese equivalents for decision authority, substantive influence, organizational information processing, coordination, PMO, Agile CoE, command staff, and decision support; record each exact query |
 
-## Inclusion rules
+These are query blocks, not evidence that searches have been executed. Search terms may be refined after a documented pilot search; preserve original and revised versions with reasons.
 
-Include primary doctrine or peer-reviewed work when it defines a relevant function, construct, relationship, boundary, or empirical finding. Use practitioner material to describe organizational labels or current practice, not as evidence of causal effects. Exclude sources that mention AI, PMO, or military staff only incidentally.
+## Venues and source handling
 
-## Current limitation
+Candidate discovery venues are Crossref, Google Scholar, and accessible publisher or bibliographic indexes; Japanese discovery should include CiNii Research and National Diet Library search resources where accessible. Use official U.S. Army/APD and Japanese Ministry of Defense repositories for primary doctrine and historical documents. Record unavailable venues and access restrictions. Crossref metadata and abstracts are discovery aids only, not full-text evidence. Use practitioner material to describe practice or terminology, not to support causal claims.
 
-The supplied instruction contains only sections 54–65. The earlier requested search protocol and literature scope, if any, are not available. No search is yet claimed complete; this file is a protocol draft, not a search log.
+## Eligibility
+
+Include a source when it provides a definition, operationalization, theory, empirical finding, boundary condition, or primary documentation relevant to at least one of the review dimensions. Include peer-reviewed research, scholarly books/chapters, and relevant official primary documents, while labeling evidence type and context.
+
+Exclude incidental mentions, duplicate records, sources without an inspectable relevant claim, and material whose only relevance is a superficial name match. Practitioner sources may be retained in a separate context set but not treated as empirical or theoretical support unless their methods warrant it.
+
+The proposed default coverage is English and Japanese, from the earliest relevant records through the final search date. Include peer-reviewed theoretical and empirical research, scholarly books and chapters, and relevant official primary documents. Keep practitioner sources in a separate context set; do not use them as causal evidence. Exclude other languages unless a specific primary source is necessary, and record any translation or access limitations. Fix and timestamp these parameters before executing the full search; log any later deviation with its reason.
+
+## Screening and extraction
+
+1. Export results with venue, date, exact query, and result count; deduplicate and record the deduplication method.
+2. Screen titles/abstracts against eligibility rules; retain exclusion reason and counts.
+3. Retrieve full text for retained records; record access failures separately from exclusions.
+4. Screen full text and record the specific reason for each exclusion.
+5. Extract claim-level page/section references and evidence type; do not code from abstracts as full-text findings.
+6. Conduct backward and forward citation checks on included foundational works; log each search and resulting decision.
+7. Preserve a flow table with identified, deduplicated, screened, full-text assessed, included, and unavailable counts.
+
+For each included source record: citation; type and context; unit of analysis; construct definitions; formal authority; substantive influence; decision support; execution/feedback; temporal relation; accountability; method and evidence; boundaries and counterexamples; exact pages; relevance; and limitations.
+
+## Comparative matrix and decision rule
+
+Compare organizational information processing, formal/substantive authority, knowledge and decision rights, coordination, decision-support theory, responsibility-allocation methods, PMO/CoE research, and commander-staff sources using the same fields:
+
+| Comparison field |
+|---|
+| Unit of analysis |
+| Formal authority and scope |
+| Substantive influence and evidence |
+| Support activities and outputs |
+| Execution and feedback |
+| Temporal relation |
+| Accountability |
+| Ability to identify mismatches |
+| Evidence and boundary conditions |
+| Additional distinction, if any, provided by the proposed procedure |
+
+Do not infer a gap from missing terminology. If existing frameworks or their combination identify the same information with equal or greater reproducibility, report that result and position the proposed procedure as an integrative recording method rather than an independent theory.
+
+## Planned pilot review and protocol safeguards
+
+Record a protocol date and version before execution. Document changes to query terms, eligibility, or extraction fields with reasons. The review is not to be called systematic or comprehensive unless coverage and selection procedures justify that description. The coding guide and literature review are separate evidence streams: the guide's illustrative boundary cases are not empirical findings.

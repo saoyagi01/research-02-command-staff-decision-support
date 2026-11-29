@@ -1,26 +1,37 @@
-# Concept Matrix (initial)
+# Comparative Theory Matrix (protocol template)
 
-| Literature stream | Unit / focal construct | What it can explain | Distinction required in this study | Open check |
-|---|---|---|---|---|
-| Organizational information processing | Task uncertainty, information-processing needs and capacity | Why information processing structures should fit decision requirements | Does a distinct staff/support-function construct add explanatory value beyond capacity fit? | Review primary sources and later critiques |
-| Knowledge and decision rights | Knowledge location, formal/substantive authority | How formal decision rights and actual influence may diverge | Code delegated approval/veto rights separately from agenda-setting, information selection, or advice | Compare definitions and analytical levels |
-| Coordination theory | Dependencies among activities and mechanisms to manage them | Why cross-functional integration and liaison are needed | Distinguish coordination support from approval authority | Identify appropriate mechanisms and boundary |
-| PMO research | Heterogeneous PMO functions and configurations | Variation in control, governance, support and organizational learning | Avoid inferring function from the label “PMO” | Examine Hobbs & Aubry full text and later studies |
-| Agile / large-scale software research | Control, autonomy, scaling and organizational adaptation | Tensions between local autonomy and organization-wide coordination | Determine whether Agile CoE is a distinct construct or one configuration | Review empirical evidence; avoid practitioner-only claims |
-| Military command-staff doctrine/history | Commander, staff, command post, information and planning roles | One bounded example of differentiated decision and support activities | Use as a heuristic only; do not transfer rank, command legitimacy, coercion or mission logic | Verify doctrine text and historical claims |
+## Status
 
-## Initial synthesis
+This matrix defines fields for the planned comparison; it does not report completed findings. "未確認" means the relevant full text has not yet been assessed against that field. Abstract-level metadata is not treated as sufficient evidence for a theory comparison.
 
-Several streams already discuss information processing, authority, coordination, PMO diversity and agile control. Therefore the proposed gap cannot be “these topics have not been studied.” The open question is whether decision-level coding of formal rights, substantive influence, support activities, and execution yields reliable distinctions or additional diagnostic information beyond the competing theories. No distinct construct or causal prediction is assumed.
+| Comparison stream | Unit of analysis | Formal authority | Substantive influence | Support activities | Execution / feedback | Temporal relation | Mismatch identification | Difference from proposed coding procedure |
+|---|---|---|---|---|---|---|---|---|
+| Organizational information processing | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 |
+| Formal and substantive decision rights | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 |
+| Knowledge and decision authority | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 |
+| Coordination theory | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 |
+| Decision-support theory | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 |
+| Responsibility-allocation methods (e.g. RACI) | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 |
+| PMO / CoE research | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 |
+| Agile / large-scale software research | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 |
+| Military command-staff sources | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 | 未確認 |
 
-## Initial evidence notes
+## Extraction rules
 
-- **Hobbs & Aubry (2007):** Crossref metadata and abstract identify a three-phase research program. The abstract reports that, at the time, there was no consensus on PMO structure, functions, or value. This supports historical context and heterogeneous-function framing, but does not establish current PMO prevalence or effectiveness.
-- **Malone & Crowston (1994):** The Crossref abstract frames coordination as managing dependencies among activities. This is a direct competing explanation for some proposed support/liaison functions.
-- **Moe et al. (2021):** The Crossref abstract describes a multiple-case study in two large telecom software organizations; teams were partly self-managing, and alignment mechanisms included both top-down control and bottom-up community participation. The findings are context-bound and are not evidence about all Agile CoEs.
-- **Lambert & Newman (2023):** The Crossref abstract describes construct work as definition, operationalization, and empirical confirmation. This supports the requirement to establish discriminant validity before treating “decision-support function” as a new construct.
-- **Military source limitation:** A 2015 U.S. Army web article was retrieved, but it is a practitioner overview of Mission Command rather than primary doctrine on staff roles. Official staff-doctrine sources remain unverified.
+For each included source, record citation and source type, organizational context, method, exact page/section, definition, evidence status, boundary conditions, counterexamples, and the rationale for each matrix entry. Use "not addressed" only after checking the relevant full text; use "unavailable" when the source could not be accessed; reserve "未確認" for work not yet completed.
 
-## Coding fields for later review
+The comparison must use identical documented decision episodes where practical. Do not infer a research gap from different labels or from a source's silence in an abstract. If existing theories or their combination identify the same information with equal or greater reproducibility, treat that as evidence against an independent theoretical contribution and consider retaining the procedure only as an integrative recording method.
 
-For each included source record: citation; type and context; unit of analysis; definition; function/authority distinction; proposed mechanism; outcome; method; evidence strength; boundary conditions; relevance; exact page/section supporting each manuscript claim.
+## Initial evidence notes (exploratory only)
+
+- Hobbs & Aubry (2007): Crossref metadata and abstract retrieved; full text and later literature are required before drawing conclusions about PMO functions or structure.
+- Malone & Crowston (1994): Crossref metadata and abstract retrieved; the abstract is a discovery lead for coordination theory, not a completed comparison.
+- Aghion & Tirole (1997): Bibliographic metadata retrieved; full text and claim-level verification remain pending.
+- Moe et al. (2021): Crossref metadata and abstract retrieved; reported findings are context-bound to the described cases and require full-text review.
+- Lambert & Newman (2023): Crossref metadata and abstract retrieved; full text is required before using it to support measurement or construct-validity claims.
+- van Manen & van Vliet (2014): Bibliographic metadata retrieved; full text and claim-level verification remain pending.
+- FM 6-0 is a bounded primary-doctrine source for U.S. Army command-post functions only. It does not establish enterprise PMO/CoE equivalence.
+
+## Extraction record
+
+Use the claim-level ledger in `review_notes/citation_audit.md` for manuscript claims and pages. Add literature-review decisions, not only bibliographic metadata, to `literature_review/search_log.md`.
