@@ -20,3 +20,14 @@ This log records initial exploratory metadata lookups only. It is not a systemat
 | 2026-11-30 | User-provided research-program document | Lead mentioning a public GSDF Education and Training Research Headquarters essay on `指揮の要訣` and the 1968 *野外令第1部* | The excerpt does not provide complete bibliographic metadata or a source URL in the working manuscript. Retain as a lead; identify and read the primary publication before citing |
 
 The literature search protocol, database coverage, eligibility decisions, and full-text coding are not complete. Search counts or comprehensiveness are not claimed. DOI/abstract metadata is not a substitute for reading the full works.
+
+## Preliminary full-text checks (not a structured search)
+
+| Date | Source / route | Purpose | Result |
+|---|---|---|---|
+| 2026-11-30 | OpenAlex API (`api.openalex.org`) topical queries on formal/real authority, information processing, RACI/responsibility assignment, decision support, and coding agreement; Crossref API for bibliographic details | Locate open-access full texts for the protocol's design decisions | Listed candidates only; counts and full result sets were not recorded, so this is not a systematic search. Located open-access copies of Aghion & Tirole (1997, Harvard DASH) and several RACI papers |
+| 2026-11-30 | PMC, Springer, Cambridge, ACL Anthology, Upenn (direct) and `r.jina.ai` text extraction for PDFs | Read full text of located sources | Read and ledgered: Artstein & Poesio (2008); Krippendorff (2011); Moher et al. (2015); Nosek et al. (2018); Gräßler et al. (2022); Feltus et al. (2009); Moe et al. (2021); Collier (2011, first half); COS Registered Reports page |
+| 2026-11-30 | Harvard DASH, University of Chicago Press, ACM Digital Library, PNAS site, MIT CCS | Read Aghion & Tirole (1997) and Malone & Crowston (1994); PNAS original page | Not read: DASH returned HTTP 429 on repeated attempts, the publisher and ACM pages returned bot challenges or HTTP 403, and the MIT URL failed. Nosek et al. was read via PMC. Recorded as unverified leads |
+| 2026-11-30 | OpenAlex | Locate Galbraith (1974), Mintzberg et al. (1976), Langley (1999) | Records found but no open full text; unread |
+
+Details and the design-decision mapping are in `preliminary_review.md`.

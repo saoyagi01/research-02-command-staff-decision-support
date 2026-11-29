@@ -4,7 +4,12 @@
 
 > **状態：最新査読判定 Major Revision。方法開発・評価研究のStudy Protocolとして再構成中の作業版**
 >
-> 実証結果を報告する論文ではなく、実証前のStudy Protocolとして位置づけています。九つの研究フェーズ、現時点で固定する事項と後続で固定する事項、資料コーパス選定計画、評価者要件、変更管理、登録・公開方針、Declarations（暫定）を追記し、証拠カテゴリーを「過程関連証拠」へ改称して分類ガイドをv0.4にしました。構造化文献レビュー、同一事例での既存手法比較、実資料コーパスによるパイロット、独立評価者による一致確認は未実施です。投稿先の選定、事前登録、倫理審査要否の判定、第二評価者の確保も未完了で、実証結果は主張していません。日本の防衛研究機関の公表資料は任意の探索対象で、全文と研究上の関連性を確認できた資料に限って採用します。
+> 実証結果を報告する論文ではなく、実証前のStudy Protocolとして位置づけています。九つの研究フェーズ、現時点で固定する事項と後続で固定する事項、資料コーパス選定計画、評価者要件、標本数・指標・閾値の選択規則、変更管理、登録・公開方針、Declarations（暫定）を追記し、証拠カテゴリーを「過程関連証拠」へ改称して分類ガイドをv0.4にしました。公開本文を確認できた9文献の予備的レビューを加えましたが、組織理論と分析単位に関する中核文献は未確認で、一部の設計判断は「根拠未確認（暫定）」です。構造化文献レビュー、同一事例での既存手法比較、実資料コーパスによるパイロット、独立評価者による一致確認は未実施です。投稿先の選定、事前登録、倫理審査要否の判定、第二評価者の確保も未完了で、実証結果は主張していません。日本の防衛研究機関の公表資料は任意の探索対象で、全文と研究上の関連性を確認できた資料に限って採用します。
+
+| 原稿の版 | 分類ガイド | 備考 |
+|---|---|---|
+| 0.9.2 | v0.4 | Study Protocolへ再構成（コミット`e1442ad`） |
+| 0.9.3 | v0.4 | 予備的文献レビューと選択規則を追加。ガイドは変更なし |
 
 ## 正式成果物候補
 
@@ -14,6 +19,7 @@
 - 暫定分類ガイド：[`conceptual_model/coding_guide_v0.4.md`](conceptual_model/coding_guide_v0.4.md)
 - 投稿先要件の確認表：[`submission/venue_requirements.md`](submission/venue_requirements.md)
 - 構造化文献レビュー案：[`literature_review/search_strategy.md`](literature_review/search_strategy.md)
+- 予備的文献レビュー（確認済み文献、設計判断との対応、未確認の手がかり）：[`literature_review/preliminary_review.md`](literature_review/preliminary_review.md)
 - 上位研究プログラム原本（ユーザー提供・無変更保存）：[`research_plan/research_program_command_staff_agile_detailed_v2.md`](research_plan/research_program_command_staff_agile_detailed_v2.md)
 - 研究計画：[`research_plan/research_plan_v2.md`](research_plan/research_plan_v2.md)
 - 概念モデル定義：[`conceptual_model/model_definition.md`](conceptual_model/model_definition.md)

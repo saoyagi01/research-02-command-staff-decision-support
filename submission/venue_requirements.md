@@ -28,6 +28,10 @@
 | 2026-11-30 | Center for Open Science, Registered Reports (`https://www.cos.io/initiatives/registered-reports`) | Registered Reportsはデータ収集前に査読する形式で、受理されたStage 1プロトコルはOSF Registryの「Registered Report Protocol Preregistration」で登録できる。Stage 1が仮受理された後に方法通りに実施する形式。 | 受理済みStage 1原稿の登録手順の確認であり、本稿が適合する雑誌の特定ではない |
 | 2026-11-30 | PLOS ONE Study Protocol ページ、SAGE Organizational Research Methods 投稿規定 | 取得できなかった（404、403）。 | 内容は未確認。推測で要件を記載しない |
 
+## 報告指針の方針
+
+臨床試験向けの報告指針（SPIRIT等）は、本研究の対象に合わないためそのまま適用しない。レビュー段階の計画は、PRISMA-P（Moher et al., 2015）を「必要に応じて」使う（同指針が他のレビュー型での利用を推奨している範囲。本文で確認済み）。投稿先が指定するStudy Protocolの項目がある場合はそれに従い、投稿先の項目と本研究固有の項目（分類軸、データ状態、コーパス選定、変更管理）を組み合わせたチェックリストを、投稿先の選定後に作成する。適切な報告指針が存在しない場合は、その旨を原稿に明記する。
+
 ## 次の作業
 
 1. 本稿の類型（方法開発・評価研究のStudy Protocol）を受理する候補誌を、実際の投稿規定を読んで3誌程度に絞る。
